@@ -1,0 +1,14 @@
+﻿{
+  "id": "AscensionRandomizer",
+  "name": "AscensionRandomizer",
+  "author": "tashan007",
+  "description": "Adds a Random Ascension option after A10 on character select. In singleplayer and multiplayer host lobbies, selecting it rolls a deterministic Ascension level from 0 to your max when the run starts.",
+  "version": "v0.0.1",
+  "min_game_version": "0.107.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.3.5"}
+  ],
+  "affects_gameplay": false
+}
